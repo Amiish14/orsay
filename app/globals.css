@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-graphite-700 antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  ::selection {
+    @apply bg-navy-500 text-white;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display font-semibold tracking-display text-navy-900;
+  }
+}
+
+@layer components {
+  .container-prose {
+    @apply mx-auto max-w-3xl px-4 sm:px-6;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-600;
+  }
+
+  .section-pad {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-navy-700 via-navy-500 to-gold-500 bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .bg-hero {
+    background:
+      radial-gradient(ellipse at top right, rgba(201, 162, 39, 0.12), transparent 60%),
+      radial-gradient(ellipse at bottom left, rgba(11, 61, 107, 0.35), transparent 60%),
+      linear-gradient(180deg, #051B31 0%, #082A4B 100%);
+  }
+
+  .ring-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-500 focus-visible:ring-offset-2;
+  }
+}

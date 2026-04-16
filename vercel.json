@@ -1,0 +1,52 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/index.php", "destination": "/", "permanent": true },
+    { "source": "/about.php", "destination": "/about", "permanent": true },
+    {
+      "source": "/Product-Sourcing.php",
+      "destination": "/solutions/sourcing-representation",
+      "permanent": true
+    },
+    {
+      "source": "/orsay-business-solutions.php",
+      "destination": "/solutions",
+      "permanent": true
+    },
+    {
+      "source": "/orsay-digital-labs.php",
+      "destination": "/solutions",
+      "permanent": true
+    },
+    {
+      "source": "/eSourcing.php",
+      "destination": "/solutions/esourcing-pro",
+      "permanent": true
+    },
+    {
+      "source": "/spend-management.php",
+      "destination": "/solutions/spend-management",
+      "permanent": true
+    },
+    {
+      "source": "/WMS.php",
+      "destination": "/solutions/warehouse-management",
+      "permanent": true
+    },
+    {
+      "source": "/ERP.php",
+      "destination": "/solutions/proconnect-erp",
+      "permanent": true
+    },
+    { "source": "/HRMS.php", "destination": "/solutions/phrms", "permanent": true },
+    {
+      "source": "/Telematics.php",
+      "destination": "/solutions/telematics-vts",
+      "permanent": true
+    },
+    { "source": "/contact.php", "destination": "/contact", "permanent": true },
+    { "source": "/career.php", "destination": "/careers", "permanent": true },
+    { "source": "/gallery.php", "destination": "/case-studies", "permanent": true },
+    { "source": "/case-study.php", "destination": "/case-studies", "permanent": true }
+  ]
+}
