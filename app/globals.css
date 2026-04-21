@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --orsay-navy: #0B3D6B;
+    --orsay-gold: #C9A227;
+    --orsay-dark: #051B31;
+    --orsay-graphite: #1D2939;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-graphite-700 antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  ::selection {
+    @apply bg-navy-500 text-white;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display font-semibold tracking-display text-navy-900;
+  }
+}
+
+@layer components {
+  .container-prose {
+    @apply mx-auto max-w-3xl px-4 sm:px-6;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-600;
+  }
+
+  .section-pad {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-navy-700 via-navy-500 to-gold-500 bg-clip-text text-transparent;
+  }
+
+  /* Section visual separators */
+  .section-divider-wave {
+    position: relative;
+  }
+  .section-divider-wave::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 48px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 48'%3E%3Cpath d='M0 48V16c240-21 480-21 720 0s480 21 720 0V48z' fill='%23F8FAFC'/%3E%3C/svg%3E") no-repeat center;
+    background-size: cover;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .section-divider-angle {
+    position: relative;
+  }
+  .section-divider-angle::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 56px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 56'%3E%3Cpath d='M0 56V0l1440 40V56z' fill='%23ffffff'/%3E%3C/svg%3E") no-repeat center;
+    background-size: cover;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Gradient muted sections */
+  .bg-section-warm {
+    background: linear-gradient(135deg, #F8FAFC 0%, #ffffff 40%, rgba(201, 162, 39, 0.04) 100%);
+  }
+
+  .bg-section-cool {
+    background: linear-gradient(135deg, rgba(11, 61, 107, 0.03) 0%, #F8FAFC 50%, rgba(201, 162, 39, 0.03) 100%);
+  }
+
+  /* Geometric pattern backgrounds */
+  .bg-pattern-grid {
+    background-image: 
+      linear-gradient(rgba(11, 61, 107, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 61, 107, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .bg-pattern-dots {
+    background-image: radial-gradient(circle, rgba(11, 61, 107, 0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Card hover lift */
+  .card-lift {
+    @apply transition-all duration-300 ease-out;
+  }
+  .card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(16, 24, 40, 0.12), 0 4px 8px rgba(16, 24, 40, 0.06);
+  }
+
+  /* Button lift */
+  .btn-lift {
+    @apply transition-all duration-200 ease-out;
+  }
+  .btn-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(11, 61, 107, 0.25);
+  }
+
+  /* Gold shimmer animation */
+  @keyframes gold-shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+  .gold-shimmer {
+    background: linear-gradient(90deg, #C9A227, #E3C864, #C9A227, #E3C864, #C9A227);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gold-shimmer 6s ease-in-out infinite;
+  }
+
+  /* Footer top gradient border */
+  .footer-gradient-border {
+    position: relative;
+  }
+  .footer-gradient-border::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #0B3D6B, #C9A227, #0B3D6B, #C9A227, #0B3D6B);
+  }
+}
+
+@layer utilities {
+  .bg-hero {
+    background:
+      radial-gradient(ellipse at top right, rgba(201, 162, 39, 0.12), transparent 60%),
+      radial-gradient(ellipse at bottom left, rgba(11, 61, 107, 0.35), transparent 60%),
+      linear-gradient(180deg, #051B31 0%, #082A4B 100%);
+  }
+
+  .ring-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-500 focus-visible:ring-offset-2;
+  }
+}

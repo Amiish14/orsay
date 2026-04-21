@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#051B31"/>
+      <stop offset="50%" stop-color="#082A4B"/>
+      <stop offset="100%" stop-color="#0B3D6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(80, 220)">
+    <text x="0" y="0" fill="#C9A227" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="4">INDIA, INTEGRATED.</text>
+    <text x="0" y="80" fill="#FFFFFF" font-family="Georgia, serif" font-size="64" font-weight="600">Orsay International</text>
+    <text x="0" y="160" fill="#D6E0ED" font-family="Georgia, serif" font-size="32" font-weight="400">Sourcing, procurement technology,</text>
+    <text x="0" y="200" fill="#D6E0ED" font-family="Georgia, serif" font-size="32" font-weight="400">and digital operations.</text>
+  </g>
+  <g transform="translate(80, 540)">
+    <rect x="0" y="0" width="8" height="8" fill="#C9A227"/>
+    <text x="24" y="8" fill="#D6E0ED" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3">ISO 9001 · IATA · MTO · ECOVADIS</text>
+  </g>
+</svg>
